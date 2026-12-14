@@ -13,7 +13,11 @@ This repository introduces the published report. Separate datasets and analysis 
 
 ## Report
 
-[Open the original report](https://ramarora09.com/documents/Comparative_Health_Statistical_Study.pdf).
+[Open the report in this repository](documents/Comparative_Health_Statistical_Study.pdf) · [Portfolio copy](https://ramarora09.com/documents/Comparative_Health_Statistical_Study.pdf).
+
+## Project preview
+
+![Scatter plots from the research report comparing life expectancy with health spending, GDP, infant mortality and urban population](assets/projects/health-statistical-analysis.png)
 
 ## Portfolio and attribution
 
